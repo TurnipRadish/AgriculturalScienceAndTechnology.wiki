@@ -6,6 +6,7 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 * 机器：
 * 主合成器——AST合成台——即将完成
 * 制作|__ 农田施肥机——未完成
-*|__ 基因提取仪——未完成
+* 制作|__ 基因提取仪——未完成
+
 
 
