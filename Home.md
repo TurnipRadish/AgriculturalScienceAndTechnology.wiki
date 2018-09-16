@@ -1,2 +1,2 @@
 Welcome to the AgriculturalScienceAndTechnology wiki!
-![ast](file:///D:/GitHub/image/ast.png)
+![file:///D:/GitHub/image/ast.png](file:///D:/GitHub/image/ast.png)
