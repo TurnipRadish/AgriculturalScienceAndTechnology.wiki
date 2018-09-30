@@ -10,5 +10,5 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 * 制作|__ 农田施肥机——未完成
 * 制作|__ 基因提取仪——未完成
 
-
+[srt](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Machines)
 
