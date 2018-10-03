@@ -35,5 +35,5 @@
 </details>
 
 其他装配工具的合成：
- * [Hammer(铁锤)](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Tools)
+ * [Hammer(铁锤)](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Hammer)
  * [Wooden Multi Purpose Pliers（木质多功能钳）](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Wooden-Multi-Purpose-Pliers)
