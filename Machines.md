@@ -9,10 +9,10 @@
 ![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/c_wcrft.png)
 ### 装配工具：
 在它合成区域的右方是工具装配栏，玩家可以在合成时放置对应的工具来对材料进行加工。\
-**工具：铁锤**：
-可以在它的合成界面中合成：\
+**工具：铁锤**
+在木质合成台按如下图方式中合成：\
 ![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/c_hammer.png)
-**外观：**\
+**外观：**
 当玩家在工具装配栏放置铁锤后，木质合成台的外部会显示铁锤的模型：
 ![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/astwcft_hammer.png)
 其他工具的合成：
