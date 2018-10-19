@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki)
 ### Machines
- * [木质合成台](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Wood-Parts-Processing-Table)
+ * [木质合成台](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Crafting-Table)
  * [AST Craft Table](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/AST-Craft-Table)
 ### Tools
  * [Hammer](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Hammer)
