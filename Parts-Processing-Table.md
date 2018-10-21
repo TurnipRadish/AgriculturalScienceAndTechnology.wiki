@@ -18,5 +18,5 @@
 
 ## 可装配工具
 
-* [](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Hammer)
+* [铁锤](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Hammer)
 * 多功能木质钳
