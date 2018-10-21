@@ -6,8 +6,8 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 * 这是目前的制作目标：
 
 * 机器：
-* 制作|__ 农田施肥机——正在制作中
-* 制作|__ 基因提取仪——未完成
+* 制作|__ 农田施肥机——基本完成
+* 制作|__ 基因提取仪——预备阶段
 
 [srt](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Machines)
 
