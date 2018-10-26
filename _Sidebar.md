@@ -10,8 +10,9 @@
  * [Wooden Multi Purpose Pliers](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Wooden-Multi-Purpose-Pliers)
 ### Items
  * [铁板](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
- * [铁丝]()
- * [红石喷射器]()
+ * [铁丝](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Wire)
+ * [铁丝网](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Mesh-Wire)
+ * [红石喷射器](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Red-Stone-Ejector)
 ### [Start](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Start)
 
 
