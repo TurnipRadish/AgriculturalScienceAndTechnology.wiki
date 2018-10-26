@@ -4,7 +4,7 @@
 ### Machines
  * [Parts Processing Table](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Parts-Processing-Table)
  * [AST Craft Table](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/AST-Craft-Table)
- * [农田施肥机](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/QQ%E6%88%AA%E5%9B%BE20181021115445.png)
+ * [农田施肥机](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Farmland_Fertiliser)
 ### Tools
  * [Hammer](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Hammer)
  * [Wooden Multi Purpose Pliers](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Wooden-Multi-Purpose-Pliers)
