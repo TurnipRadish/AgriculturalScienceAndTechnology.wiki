@@ -11,8 +11,4 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 
 [srt](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Machines)
 
-# 平衡性调整
-
-关于模组正式版的发布日期，初步定在2019年8月。
-在这之前也会发布公测版本，采纳玩家的意见。然后就会进行平衡性测试，并进行全面更新。
 
