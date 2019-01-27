@@ -13,6 +13,13 @@
  * [铁丝](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Wire)
  * [铁丝网](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Mesh-Wire)
  * [红石喷射器](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Red-Stone-Ejector)
+
+ * [铜锭](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
+### 矿物
+ * [铜粒](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
+ * [铝粒](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
+ * [锡粒](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
+ * [赤铁矿](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
 ### [Start](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Start)
 
 
