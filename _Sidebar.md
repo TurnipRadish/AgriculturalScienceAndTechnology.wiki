@@ -5,6 +5,7 @@
  * [Parts Processing Table](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Parts-Processing-Table)
  * [AST Craft Table](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/AST-Craft-Table)
  * [农田施肥机](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Farmland-Fertiliser)
+ * [红石发电机](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Farmland-Fertiliser)
 ### Tools
  * [Hammer](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Hammer)
  * [Wooden Multi Purpose Pliers](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Wooden-Multi-Purpose-Pliers)
@@ -20,6 +21,10 @@
  * [铝粒](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
  * [锡粒](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
  * [赤铁矿](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Iron-Plate)
+###电子
+ * [微型电路板](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Farmland-Fertiliser)
+ * [红石电路板](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Farmland-Fertiliser)
+ * [红石中控多端模块](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Farmland-Fertiliser)
 ### [Start](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Start)
 
 
