@@ -32,6 +32,7 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 2019/1/3-2019/1/21 期间暂停开发。\
 2019/1/25  添加了木质框架，更改了筛沙机的模型，为沙筛更改了模型文件和与木质框架的交互形式。\
 2019/1/25  19:37添加了铜粒和赤铁矿并为其添加了对应的战利品表给予形式。\
+2019/1/27  添加了红石发电机有关的电子品以及一些GUI材质和模型。\
 2019/1/28  重写了铁框和木框的代码，开始添加部件加工台的合成系统，修改了部件加工台的材质。
 
 [srt](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Machines)
