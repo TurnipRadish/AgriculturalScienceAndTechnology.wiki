@@ -5,11 +5,11 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 * 这是一个目前由个人开发的原版模组（vanilla mod）目前进度缓慢，处于内测阶段。
 * 这是目前的制作情况：
 
-* 机器和主进程方块：
-* 木质框架：完成
-* 沙筛机：正在制作
-* 农田施肥机:更新重做
-* 基因提取仪:待更新
+机器和主进程方块全部重新开发中......：\
+* 木质框架:
+* 沙筛机：
+* 农田施肥机:
+* 基因提取仪:
 
 开发日志：
 2018/9/15 制作出基本结构。\
@@ -35,6 +35,7 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 2019/1/27  添加了红石发电机有关的电子品以及一些GUI材质和模型。\
 2019/1/28  重写了铁框和木框的代码，开始添加部件加工台的合成系统，修改了部件加工台的材质。\
 2019/3/29  开始重新构建全部文件。修改了铜粒和锡粒的材质，修改了部件加工台和零件装配台的材质。修改了资源包pack.png文件。
+2019/4/6-7 方块：添加三叶花和三叶花方块，添加三叶花发电机，添加铜质导管，添加蒸发器
 
 [srt](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Machines)
 
