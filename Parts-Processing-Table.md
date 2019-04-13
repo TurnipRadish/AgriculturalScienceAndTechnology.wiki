@@ -1,4 +1,10 @@
+# 制作方法
 
+
+
+
+
+# 历史(曾经部件加工台使用的条目)
 **部件加工台(Parts Processing Table)** 是AST模组的主合成台。其外观为木质拼合结构，和木质方块搭配很合适。
 ![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/astwcft.png)
 # 合成
