@@ -1,7 +1,9 @@
 # 制作方法
+![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/blocks_show/make_pa1.png)
 
+![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/blocks_show/make_pa2.png)
 
-
+![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/blocks_show/make_pa_f.png)
 
 
 # 历史(曾经部件加工台使用的条目)
