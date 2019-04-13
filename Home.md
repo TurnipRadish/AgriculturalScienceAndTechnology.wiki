@@ -35,8 +35,10 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 2019/1/25  19:37添加了铜粒和赤铁矿并为其添加了对应的战利品表给予形式。\
 2019/1/27  添加了红石发电机有关的电子品以及一些GUI材质和模型。\
 2019/1/28  重写了铁框和木框的代码，开始添加部件加工台的合成系统，修改了部件加工台的材质。\
-2019/3/29  开始重新构建全部文件。修改了铜粒和锡粒的材质，修改了部件加工台和零件装配台的材质。修改了资源包pack.png文件。
+2019/3/29  开始重新构建全部文件。修改了铜粒和锡粒的材质，修改了部件加工台和零件装配台的材质。修改了资源包pack.png文件。\
 2019/4/6-7 方块：添加三叶花和三叶花方块，添加三叶花发电机，添加铜质导管，添加蒸发器
+2019/4/13 更新日志：添加了三叶花发电机与铜芯导线连接时的模型改变
+![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/change_log_photos/2019-4-13.png)
 
 [srt](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Machines)
 
