@@ -2,6 +2,7 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 
 ![ast](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/n1_ast.png)
 
+* 特殊提示：本wiki多图，手机纯流量党请谨慎观看
 * 这是一个目前由个人开发的原版模组（vanilla mod）目前进度缓慢，处于内测阶段。
 * 这是目前的制作情况：
 
