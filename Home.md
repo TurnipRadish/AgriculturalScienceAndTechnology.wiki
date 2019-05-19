@@ -12,6 +12,12 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 * 农田施肥机:
 * 基因提取仪:
 
+# 最新更新：筛沙机(SandMachine)
+
+![](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/blob/master/game_pictures/blocks_show/sm.png)
+### ——作为领导模组的核心力量之一，他当然应该在这时出场！
+
+
 开发日志：
 2018/9/15 制作出基本结构。\
 2018/10/2 添加了胶质线轴，修改了合成中的物品数量问题，修改了语言，模型文件。\
