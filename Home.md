@@ -48,5 +48,6 @@ Welcome to the AgriculturalScienceAndTechnology wiki!
 
 2019/5/19 基本完成筛沙机的重写。
 [srt](https://github.com/TurnipRadish/AgriculturalScienceAndTechnology/wiki/Machines)
+2019/7/18 模组暂时开始长时间停止更新。
 
 
